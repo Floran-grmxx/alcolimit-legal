@@ -1,20 +1,22 @@
 # alcolimit-legal
 
-Pages légales publiques de l'application **AlcoLimit**, hébergées via **GitHub Pages**.
+Public legal pages for the **AlcoLimit** app, hosted via **GitHub Pages**.
 
-Ce dépôt sert uniquement à publier les documents légaux d'AlcoLimit à une URL publique — exigence du **Google Play Store** et du **RGPD** :
+This repository only serves to publish AlcoLimit's legal documents at a public URL — a requirement of the **Google Play Store** and the **GDPR**:
 
-- Politique de confidentialité
-- Conditions Générales d'Utilisation (CGU)
-- Mentions légales
-- Avertissement santé
+- Privacy policy
+- Terms of use (CGU)
+- Legal notice
+- Health disclaimer
 
-## Contenu
+The pages themselves are in French, as the app targets French users.
 
-- `index.html` — page unique regroupant les textes légaux.
+## Contents
 
-## Publication
+- `index.html` — single page containing all the legal texts.
 
-Le site est servi par **GitHub Pages** depuis la branche par défaut. L'URL publique est référencée dans l'application AlcoLimit (écran d'onboarding et paramètres) ainsi que dans la fiche Play Store (champ « Règles de confidentialité »).
+## Publishing
 
-> Le code source de l'application se trouve dans le dépôt **AlcoLimit** (privé).
+The site is served by **GitHub Pages** from the default branch. The public URL is referenced in the AlcoLimit app (onboarding screen and settings) and in the Play Store listing ("Privacy policy" field).
+
+> The app's source code lives in the **AlcoLimit** repository (private).
